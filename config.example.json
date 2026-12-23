@@ -1,0 +1,9 @@
+{
+  "paths": ["/etc/ssh", "/opt/myapp"],
+  "db": "integrity.json",
+  "log": "alerts.log",
+  "exclude": ["*.log", "__pycache__"],
+  "interval": 60,
+  "telegram_token": "",
+  "telegram_chat_id": ""
+}

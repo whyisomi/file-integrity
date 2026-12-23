@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+integrity.json
+alerts.log
+config.json
