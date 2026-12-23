@@ -2,7 +2,7 @@
 
 [![Tests](https://github.com/whyisomi/file-integrity/actions/workflows/test.yml/badge.svg)](https://github.com/whyisomi/file-integrity/actions/workflows/test.yml)
 
-![Пример работы FIM](docs/terminal.png)
+![Пример работы FIM](docs/demo.gif)
 
 Контроль целостности файлов по SHA-256: снимает базовую линию («снимок») файлов и каталогов,
 а затем при каждой проверке находит изменения — модифицированные, добавленные и удалённые файлы.
@@ -78,5 +78,5 @@ python3 -m unittest -v
 fim.py               — хэширование, снимок, diff, алерты, Telegram, CLI
 test_fim.py          — тесты хэшей, снимков, exclude и полного цикла init→check→update
 config.example.json  — пример конфига
-docs/terminal.png    — скриншот демо-прогона
+docs/demo.gif    — скриншот демо-прогона
 ```
